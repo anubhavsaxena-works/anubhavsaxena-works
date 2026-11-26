@@ -18,9 +18,17 @@ I run the operating rhythm for senior leaders: priorities tracked to closure, ve
 
 **Tools:** Jira, Asana, Microsoft Copilot, Claude
 
-## Projects (in progress)
+## Projects
 
-Sample-data projects that show how I run programs and operations. Each repo will be linked here as it is published: PMO Command Center (Excel), Operations KPI Dashboard, Vendor and Event Budget Tracker, Agile/Scrum Project Kit, AI Meeting-to-Action Tracker (Python + Claude API).
+Sample-data projects that show how I run programs and operations. All data is fictional.
+
+| Project | What it shows |
+|---|---|
+| [PMO Command Center](https://github.com/anubhavsaxena-works/pmo-command-center) | Program register with auto RAG status, milestones, RAID log and a live dashboard (Excel) |
+| [Operations KPI Dashboard](https://github.com/anubhavsaxena-works/operations-kpi-dashboard) | Monthly scorecard: volume, SLA, backlog, cost per ticket and CSAT against targets (Excel) |
+| [Vendor and Event Budget Tracker](https://github.com/anubhavsaxena-works/vendor-event-budget-tracker) | Weighted vendor scoring, budget vs actual, approval routing by spend limit (Excel) |
+| [Agile / Scrum Project Kit](https://github.com/anubhavsaxena-works/agile-scrum-project-kit) | Sprint planning, backlog, board, burndown, velocity and retrospective, plus ceremony guides |
+| [Meeting-to-Action Tracker](https://github.com/anubhavsaxena-works/meeting-to-action-tracker) | Turns meeting notes into an owner-wise action list (Python, optional Claude API) |
 
 ## Connect
 
