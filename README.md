@@ -28,6 +28,9 @@ Sample-data projects that show how I run programs and operations. All data is fi
 | [Operations KPI Dashboard](https://github.com/anubhavsaxena-works/operations-kpi-dashboard) | Monthly scorecard: volume, SLA, backlog, cost per ticket and CSAT against targets (Excel) |
 | [Vendor and Event Budget Tracker](https://github.com/anubhavsaxena-works/vendor-event-budget-tracker) | Weighted vendor scoring, budget vs actual, approval routing by spend limit (Excel) |
 | [Meeting-to-Action Tracker](https://github.com/anubhavsaxena-works/meeting-to-action-tracker) | Turns meeting notes into an owner-wise action list (Python, optional Claude API) |
+| [Expense Reconciliation Tracker](https://github.com/anubhavsaxena-works/expense-reconciliation-tracker) | Matches a card statement against expense reports and lists what to chase (Python) |
+| [Weekly Business Review Kit](https://github.com/anubhavsaxena-works/weekly-business-review-kit) | One-page weekly review from OKR and action data, with RAG status and overdue actions (Python) |
+| [Executive Office Playbook](https://github.com/anubhavsaxena-works/executive-office-playbook) | Templates for leadership cadence, board meetings and offsites (Markdown) |
 
 ## Connect
 
